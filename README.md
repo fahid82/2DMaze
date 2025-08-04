@@ -79,3 +79,7 @@ You can modify these constants in the source code:
 - `mazeWidth` and `mazeHeight`: Size of the maze grid
 - `cellSize`: Size of each cell in pixels (OpenGL version)
 - Start and goal positions in the solver functions
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
