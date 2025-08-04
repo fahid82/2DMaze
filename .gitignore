@@ -1,0 +1,31 @@
+# Compiled executables
+maze_opengl
+mazeASCII
+maze_debug
+maze_validate
+debug_start
+test_rebuilt
+
+# Object files
+*.o
+*.obj
+
+# macOS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build directories
+build/
+dist/
